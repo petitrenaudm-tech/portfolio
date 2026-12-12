@@ -126,3 +126,39 @@
     font-size: 20px;
     color: var(--texte);
 }
+
+/* Encadré « Ma recherche d'alternance » : intitulé à gauche, valeur à droite */
+.fiche-alternance {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 10px 20px;
+    margin: 0;
+}
+
+.fiche-alternance dt {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--bordeaux-clair);
+    padding-top: 3px;
+}
+
+.fiche-alternance dd {
+    margin: 0;
+}
+
+.legende {
+    font-size: 14px;
+    color: var(--texte-doux);
+}
+
+@media screen and (max-width: 640px) {
+    .fiche-alternance {
+        grid-template-columns: 1fr;
+        gap: 2px;
+    }
+    .fiche-alternance dd {
+        margin-bottom: 10px;
+    }
+}
