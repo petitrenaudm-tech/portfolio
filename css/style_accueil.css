@@ -1,0 +1,128 @@
+/* Accueil : une seule idée, centrée, avec beaucoup d'air */
+#hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 96px;
+}
+
+#moi {
+    width: 128px;
+    height: 128px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 44px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    background: linear-gradient(160deg, var(--bordeaux-clair), var(--bordeaux));
+    border-radius: 50%;
+    border: 1px solid var(--contour);
+    box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.04), 0 20px 50px rgba(142, 27, 58, 0.45);
+    animation: apparition 0.6s ease-out both;
+}
+
+#hero h1 {
+    margin: 32px 0 8px;
+    animation: apparition 0.6s 0.1s ease-out both;
+}
+
+.sous-titre {
+    margin: 0;
+    font-size: clamp(18px, 2.4vw, 22px);
+    font-weight: 300;
+    color: var(--texte-doux);
+    animation: apparition 0.6s 0.2s ease-out both;
+}
+
+.recherche {
+    display: inline-block;
+    margin: 32px 0;
+    padding: 10px 22px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid var(--contour);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    animation: apparition 0.6s 0.3s ease-out both;
+}
+
+.boutons {
+    animation: apparition 0.6s 0.4s ease-out both;
+}
+
+.bouton {
+    display: inline-block;
+    margin: 6px;
+    padding: 12px 26px;
+    border-radius: 999px;
+    background-color: var(--bordeaux);
+    color: white;
+    font-weight: 500;
+    transition: background-color 0.3s ease-out, transform 0.3s ease-out;
+}
+
+.bouton:hover {
+    background-color: var(--bordeaux-clair);
+    text-decoration: none;
+    transform: translateY(-2px);
+}
+
+.bouton-clair {
+    background-color: transparent;
+    border: 1px solid var(--contour);
+    color: var(--texte);
+}
+
+.bouton-clair:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.liste-technos {
+    list-style: none;
+    padding: 0;
+}
+
+.liste-technos li {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--contour);
+    color: var(--texte-doux);
+}
+
+.liste-technos li:last-child {
+    border-bottom: none;
+}
+
+.liste-technos strong {
+    color: var(--texte);
+}
+
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.carte {
+    display: block;
+    padding: 28px;
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--contour);
+    color: var(--texte-doux);
+    transition: transform 0.4s ease-out, background-color 0.4s ease-out;
+}
+
+.carte:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.09);
+    text-decoration: none;
+}
+
+.carte h3 {
+    margin-top: 0;
+    font-size: 20px;
+    color: var(--texte);
+}

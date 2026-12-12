@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Mes projets · Miguel Petitrenaud</title>
+        <meta name="description" content="Projets réalisés en BUT informatique par Miguel Petitrenaud : application en C, recueil de besoin, base de données PostgreSQL, site web.">
+        <link rel="stylesheet" href="../css/style_commun.css">
+        <link rel="stylesheet" href="../css/style_projets.css">
+    </head>
+    <body>
+        <nav>
+            <a class="nav-link" href="index.html">Accueil</a>
+            <a class="nav-link" href="projets.html">Projets</a>
+            <a class="nav-link" href="competences.html">Compétences BUT</a>
+            <a class="nav-link" href="parcours.html">Parcours</a>
+            <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+        <header>
+            <h1>Mes projets</h1>
+            <p class="intro">Les projets de mon premier semestre de BUT (les SAE). Pour chacun : le contexte, ce que j'ai fait moi-même, et ce que j'en ai appris.</p>
+        </header>
+
+        <main>
+            <article class="projet" id="sae101">
+                <h2>Gestion des adhérents d'un complexe sportif</h2>
+                <p class="infos">SAE 1.01 · octobre-novembre 2026 · en binôme · <span class="badge">Réaliser</span></p>
+                <h3>Contexte</h3>
+                <p>Développer une application console pour un complexe sportif fictif, « LeComplexe » : 7 sports, une carte à points (1 point = 1 €), 2 activités maximum par jour avec 25 % de réduction sur la deuxième.</p>
+                <h3>Ce que j'ai fait</h3>
+                <ul>
+                    <li>Le menu, le programme principal, la recherche d'un adhérent et le choix d'une activité (vérification de la carte, de la limite et du tarif).</li>
+                    <li>La sauvegarde des adhérents dans un fichier et leur chargement au démarrage.</li>
+                    <li>L'affichage d'un adhérent et le nombre d'inscrits par sport.</li>
+                    <li>Mon binôme a posé la base, écrit les jeux d'essai (4 par fonction) et la documentation Doxygen.</li>
+                </ul>
+                <h3>Technologies</h3>
+                <p>C, fichiers texte, Doxygen, Git.</p>
+                <h3>Ce que j'ai appris</h3>
+                <p>À améliorer mon code au fil des essais et à le regarder d'un œil critique. Par exemple, j'ai corrigé le code pour qu'un adhérent ne puisse plus avoir un solde négatif. Au final, j'ai repris presque toutes les fonctions.</p>
+                <h3>Ce que je ferais mieux</h3>
+                <p>Mieux contrôler les saisies (« 12abc » n'est pas refusé), garder les compteurs du jour d'un lancement à l'autre, et ne pas réécrire directement le fichier de sauvegarde.</p>
+            </article>
+
+            <article class="projet" id="sae105">
+                <h2>Recueil de besoin pour une agence de voyage</h2>
+                <p class="infos">SAE 1.05 · octobre-novembre 2026 · en équipe · <span class="badge">Conduire</span></p>
+                <h3>Contexte</h3>
+                <p>Un enseignant jouait le rôle d'un client qui voulait un site pour son agence de voyage. Nous avions deux rendez-vous pour comprendre son besoin, puis il fallait le formaliser. Pas de code dans cette SAE.</p>
+                <h3>Ce que j'ai fait</h3>
+                <ul>
+                    <li>Préparé des questions pour les rendez-vous et rédigé les réponses du client.</li>
+                    <li>Écrit les 3 personas et les user stories.</li>
+                    <li>Avec l'équipe : maquettes des écrans (accueil, administration, réservation) et une vidéo de présentation de 60 secondes.</li>
+                </ul>
+                <h3>Ce que j'ai appris</h3>
+                <p>Interroger le client m'a montré ce qui comptait vraiment pour lui, son point de vue à lui, et pas seulement l'idée que je m'en faisais.</p>
+            </article>
+
+            <article class="projet" id="sae104">
+                <h2>Base de données pour AeroLoc</h2>
+                <p class="infos">SAE 1.04 · en cours (rendu le 18 décembre 2026) · groupe de 3 · <span class="badge">Gérer</span></p>
+                <p>Base PostgreSQL pour une entreprise de location d'avions : 7 tables avec contraintes, modèles conceptuel et logique (MCD, MLD), requêtes d'analyse. J'ai aussi écrit deux parties du dossier d'économie (le marché et les types de données).</p>
+                <p class="a-venir">Fiche complète après le rendu.</p>
+            </article>
+
+            <article class="projet" id="sae106">
+                <h2>Positionnement économique et écologique d'AeroLoc</h2>
+                <p class="infos">SAE 1.06 · en cours (rendus les 18 et 20 décembre 2026) · groupe de 3 · <span class="badge">Collaborer</span></p>
+                <p>Analyse de l'entreprise (acteurs, SWOT, empreinte carbone), un site d'une page en HTML5/CSS3 que j'ai commencé et amélioré, et une vidéo de 3 minutes.</p>
+                <p class="a-venir">Fiche complète après le rendu.</p>
+            </article>
+
+            <p class="note">Le code des SAE est sur les dépôts privés de l'IUT. Je peux le montrer sur demande.</p>
+        </main>
+        <footer>
+            <p><a href="mailto:Petitrenaudm@gmail.com">Petitrenaudm@gmail.com</a> · <a href="../docs/CV_Miguel_Petitrenaud_Alternance_Developpeur.pdf">Mon CV (PDF)</a></p>
+            <p>Mis à jour en décembre 2026 · <a href="#">Retour en haut</a></p>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,43 @@
+.projet {
+    scroll-margin-top: 90px;
+}
+
+.projet h3 {
+    margin: 28px 0 6px;
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--bordeaux-clair);
+}
+
+.projet p,
+.projet li {
+    color: var(--texte-doux);
+}
+
+.infos {
+    font-size: 15px;
+}
+
+.badge {
+    display: inline-block;
+    margin-left: 4px;
+    padding: 3px 12px;
+    border-radius: 999px;
+    background: rgba(142, 27, 58, 0.35);
+    border: 1px solid rgba(194, 56, 95, 0.5);
+    color: var(--texte);
+    font-size: 13px;
+}
+
+.a-venir,
+.note {
+    font-style: italic;
+    color: var(--texte-doux);
+}
+
+.note {
+    text-align: center;
+    margin-top: 40px;
+}

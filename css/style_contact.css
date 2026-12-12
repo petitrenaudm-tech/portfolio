@@ -1,0 +1,66 @@
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 560px;
+    padding: 40px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.04));
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid var(--contour);
+    border-radius: 28px;
+}
+
+label {
+    margin-top: 18px;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: var(--texte-doux);
+}
+
+input,
+select,
+textarea {
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 16px;
+    color: var(--texte);
+    background: rgba(0, 0, 0, 0.35);
+    border: 1px solid var(--contour);
+    border-radius: 12px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: var(--bordeaux-clair);
+    box-shadow: 0 0 0 3px rgba(194, 56, 95, 0.3);
+}
+
+input[type="submit"] {
+    margin-top: 28px;
+    padding: 13px;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--bordeaux);
+    font-weight: 500;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--bordeaux-clair);
+}
+
+.bouton-mail {
+    display: inline-block;
+    padding: 12px 26px;
+    border-radius: 999px;
+    background-color: var(--bordeaux);
+    color: white;
+    font-weight: 500;
+}
+
+.bouton-mail:hover {
+    background-color: var(--bordeaux-clair);
+    text-decoration: none;
+}

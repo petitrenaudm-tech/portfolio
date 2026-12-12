@@ -1,0 +1,212 @@
+/* Version test « apple-design » : noir, bordeaux, verre, beaucoup d'espace */
+:root {
+    --noir: #0a0a0c;
+    --bordeaux: #8e1b3a;
+    --bordeaux-clair: #c2385f;
+    --texte: #f5f5f7;
+    --texte-doux: rgba(245, 245, 247, 0.72);
+    --verre: rgba(255, 255, 255, 0.06);
+    --contour: rgba(255, 255, 255, 0.14);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--texte);
+    background-color: var(--noir);
+    /* Fond riche pour que l'effet verre se voie : deux halos bordeaux très doux */
+    background-image:
+        radial-gradient(circle at 15% 0%, rgba(142, 27, 58, 0.45), transparent 45%),
+        radial-gradient(circle at 90% 60%, rgba(142, 27, 58, 0.25), transparent 40%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Barre de navigation en verre */
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
+    position: sticky;
+    top: 12px;
+    z-index: 10;
+    width: fit-content;
+    max-width: calc(100% - 24px);
+    margin: 12px auto 0;
+    padding: 6px;
+    background: rgba(20, 20, 24, 0.55);
+    backdrop-filter: blur(20px) saturate(160%);
+    -webkit-backdrop-filter: blur(20px) saturate(160%);
+    border: 1px solid var(--contour);
+    border-radius: 999px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+nav .nav-link {
+    padding: 7px 16px;
+    border-radius: 999px;
+    color: var(--texte-doux);
+    text-decoration: none;
+    font-size: 14px;
+    transition: background-color 0.3s ease-out, color 0.3s ease-out;
+}
+
+nav .nav-link:hover,
+nav .nav-link:focus-visible {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--texte);
+    outline: none;
+}
+
+header,
+main,
+footer {
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Hiérarchie par la taille et la graisse */
+h1 {
+    margin: 96px 0 16px;
+    font-size: clamp(40px, 7vw, 72px);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+}
+
+h2 {
+    font-size: clamp(26px, 4vw, 36px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0 0 16px;
+}
+
+h3 {
+    font-weight: 600;
+}
+
+a {
+    color: var(--bordeaux-clair);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.intro {
+    font-size: clamp(19px, 2.4vw, 24px);
+    font-weight: 300;
+    color: var(--texte-doux);
+    max-width: 700px;
+    margin-bottom: 64px;
+}
+
+/* Cartes en verre */
+section,
+article {
+    margin-bottom: 24px;
+    padding: 40px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), var(--verre));
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid var(--contour);
+    border-radius: 28px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 20px 50px rgba(0, 0, 0, 0.35);
+    animation: apparition 0.6s ease-out both;
+}
+
+/* Apparition douce : fondu + glissement de 24px */
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    section,
+    article {
+        animation: none;
+    }
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    text-align: left;
+    color: var(--texte-doux);
+    margin-bottom: 12px;
+}
+
+th,
+td {
+    padding: 14px 10px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--contour);
+}
+
+thead th {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--texte-doux);
+}
+
+tbody th {
+    font-weight: 600;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+footer {
+    margin-top: 96px;
+    padding-bottom: 48px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--texte-doux);
+}
+
+@media screen and (max-width: 640px) {
+    section,
+    article {
+        padding: 24px;
+        border-radius: 22px;
+    }
+    h1 {
+        margin-top: 64px;
+    }
+    th,
+    td {
+        padding: 10px 6px;
+        font-size: 14px;
+    }
+}
